@@ -1,5 +1,7 @@
+TODO: explain a little more each key/value definition.
+
 Sent at each UI change :
-{
+```{
   "conf": {
     "laps": 40,
     "players": 4,
@@ -31,9 +33,10 @@ Sent at each UI change :
     ]
   }
 }
+```
 
 Sent when raceState change or every X sec:
-{
+```{
   "race": {
     "state": "WAIT",
     "lap": 0,
@@ -41,10 +44,10 @@ Sent when raceState change or every X sec:
     "message": "test Char pointer"
   }
 }
-
+```
 
 Sent only when raceState == RACE | FINNISH, and when new even detected
-{
+```{
   "live": {
     "rank": 3,
     "id": 4660,
@@ -59,4 +62,4 @@ Sent only when raceState == RACE | FINNISH, and when new even detected
       1728
     ]
   }
-}
+}```
