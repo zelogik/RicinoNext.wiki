@@ -1,4 +1,4 @@
 Welcome to the RicinoNext wiki!
 
-[[Link Text|WikiPage]]
+[[JSON API: Server -> Client|JSON-API:-server----client]]
 
