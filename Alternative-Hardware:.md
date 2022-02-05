@@ -14,7 +14,9 @@ Sorted by priority (top is high priority)
 - Add sound/noice
 
      use YX5300 or something like this (another uC connected by i2c)
-
+- (re)Add zround protocol?
+     
+     As webui will not save history (maybe yes, but need to find a way...), zround (Next Level Timing Software) could add statistic/history etc..
 
 - Add i2c to KNX ( specific for my need :-D)
 
