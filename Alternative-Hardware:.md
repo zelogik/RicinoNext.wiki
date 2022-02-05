@@ -8,8 +8,9 @@ Sorted by priority (top is high priority)
 
 - don't use ESP8266 / ESP32:
 
-     use SAMD21 + ESP21 ( with i2c connection or direct Serial ?)
+     use SAMD21 + ESP01 ( with i2c connection or direct Serial ?)
 
+     use that function to add computer connection (serial).
 
 - Add sound/noice
 
