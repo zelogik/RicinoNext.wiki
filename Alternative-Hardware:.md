@@ -12,6 +12,10 @@ Sorted by priority (top is high priority)
 
      use that function to add computer connection (serial).
 
+- Add rfid (kyosho like) tag
+     MLX90121 + 328p, need to update my RF/electronic knowledge :-D
+     really cheap ISO15693 RFID tag for each ID
+     id example: E007000012C080
 - Add sound/noice
 
      use YX5300 or something like this (another uC connected by i2c)
