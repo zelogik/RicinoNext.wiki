@@ -2,8 +2,8 @@ Sorted by priority (top is high priority)
 
 
 - don't use the i2c receiver gate:
-
-     use MCP2120 and simple irda receiver : need check hardware setup.
+    - use MCP2120 and simple irda receiver : need check hardware setup.
+    - Or use a real robitronic gate, ezlap, connected in uart, new USB look like it's just old uart with USB converter (ftdi/cp2102/..)
 
 
 - don't use ESP8266 / ESP32:
