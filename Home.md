@@ -6,3 +6,4 @@ Welcome to the RicinoNext wiki!
 
 [[Alternative Hardware|Alternative-Hardware:]]
 
+[[DIY Hardware procedure|DIY-Hardware-procedure]]
